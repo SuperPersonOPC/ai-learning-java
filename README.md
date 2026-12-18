@@ -1,6 +1,6 @@
 # ai-learning-java
 
-It is for AI learning in Java language.
+It is for AI learning in Java language. Please learn it.
 
 ## Spring Boot + Spring AI module
 
